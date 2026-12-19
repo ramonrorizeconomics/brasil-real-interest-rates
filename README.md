@@ -26,7 +26,7 @@ $$r_{\text{net}} = \left( \frac{1 + i_{12m}(1 - \tau)}{1 + \pi_{12m}} \right) - 
 *(Note: This study evaluates realized **ex-post** rates rather than forward-looking **ex-ante** market expectations.)*
 
 ## 4. Key Empirical Findings
-- **Negative Real Returns (2020–2022):** Despite the nominal Selic's consistent, strictly positive nature throughout the ten-year period in question, net investor realized returns reached negative values between 2020 and 2022, as well as a minimum of **-7.07% per annum** within this almost two-year-long trend, leading to real purchasing power loss.
+- **Negative Real Returns (2020-2022):** Despite the nominal Selic's consistent, strictly positive nature throughout the ten-year period in question, net investor realized returns reached negative values between 2020 and 2022, as well as a minimum of **-7.07% per annum** within this almost two-year-long trend, leading to real purchasing power loss.
 - **Recent Monetary Tightening (Nov/2026):** As of November 2026, 12-month compounding points to the Selic rate at **14.14%**, while the IPCA, as Brazil's official Extended National Consumer Price Index, stands at **4.82%**. The gross and net real yield rates associated, respectively, to pre-tax values and post-tax modeling, are **+8.89%** and **+6.87% per annum**.
 - **Tax Impact:** The constant spread between the orange and dotted green curves reflects the tax wedge differential between the real yields before and after the application of the 15% withholding income tax, which inherently and invariably reduces these returns, a trend from which the current national macroeconomic landscape is evidently not exempt.
 
