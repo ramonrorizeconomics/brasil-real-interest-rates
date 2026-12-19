@@ -1,3 +1,5 @@
+[Leia esta análise em Português (BR)](README_PT.md)
+
 # An Inflationary and Tax Analysis of Nominal Yield and Ex-Post Real Interest Rates in Brazil (2016-2026)
 
 ## 1. Overview
