@@ -3,6 +3,7 @@
 ## 1. Overview
 The current study is aimed at analyzing how Brazil's benchmark overnight policy interest rate (Selic), the Extended National Consumer Price Index (IPCA) and the statutory withholding income tax (IR) applied to investment returns in the country's sovereign debt market have impacted the real purchasing power of Brazilian investors in the last 10 years, from December 2016 to November 2026.
 
+
 ![Ex-Post Real Interest Rates in Brazil](brazil_real_interest_rates_2016_2026_en.png)
 
 ## 2. Economic Motivation
